@@ -4,11 +4,11 @@
 <text x="40" y="100" font-family="'Segoe UI',Arial,sans-serif" font-size="22" fill="#cbd5e1">Hi there, I'm</text>
 <text x="38" y="180" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="84" fill="#f1f5f9">MOHAMMAD</text>
 <text x="38" y="262" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="84" fill="#3b82f6">ARSHIYAN</text>
-<text x="470" y="262" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="26" fill="#f1f5f9">DATA.</text><text x="470" y="290" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="26" fill="#f1f5f9">DECISIONS.</text>
-<text x="40" y="308" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">BCA Student · AI Data Analyst &amp; Business Analyst Trainee</text>
-<text x="40" y="336" font-family="'Courier New',Consolas,monospace" font-size="14" fill="#94a3b8">Turning raw data into dashboards, insights &amp; full-stack products.</text>
+<text x="470" y="262" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="26" fill="#f1f5f9">FULL-STACK.</text><text x="470" y="290" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="26" fill="#f1f5f9">BEYOND.</text>
+<text x="40" y="308" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" fill="#e2e8f0">Full Stack Engineer · Node.js · React · REST APIs</text>
+<text x="40" y="336" font-family="'Courier New',Consolas,monospace" font-size="14" fill="#94a3b8">Shipping 10+ SaaS apps &amp; APIs on AWS · 1.5+ years of experience.</text>
 <circle cx="800" cy="190" r="170" fill="url(#glow)"/><circle cx="800" cy="190" r="115" fill="#0b1b3f" stroke="#ff5a1f" stroke-width="3"/>
 <text x="800" y="222" text-anchor="middle" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="92" fill="#3b82f6">MA</text>
-<rect x="690" y="318" width="250" height="36" rx="6" fill="#0d2250" stroke="#3b82f6"/><text x="815" y="341" text-anchor="middle" font-family="'Courier New',Consolas,monospace" font-size="13" fill="#e2e8f0">DATA ANALYTICS · FULL-STACK</text>
+<rect x="690" y="318" width="250" height="36" rx="6" fill="#0d2250" stroke="#3b82f6"/><text x="815" y="341" text-anchor="middle" font-family="'Courier New',Consolas,monospace" font-size="13" fill="#e2e8f0">FULL-STACK · BACKEND · CLOUD</text>
 <text x="40" y="364" font-family="'Courier New',Consolas,monospace" font-size="12" fill="#64748b">Prayagraj, IN  ·  United University  ·  CGPA 8.25</text>
 </svg>
